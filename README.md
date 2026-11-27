@@ -1,7 +1,6 @@
 # pii-redactor
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-pii-redactor)](https://pypi.org/project/trysac-pii-redactor/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-pii-redactor)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u009-pii-redactor/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u009-pii-redactor/actions/workflows/ci.yml)
 
 Detect and mask emails, phones, Luhn-valid cards, ISO 13616 IBANs and IPv4 addresses before text reaches an LLM, with reversible placeholders and a written threat model.
@@ -12,10 +11,12 @@ Prompts built from user content carry emails, phone numbers, card numbers and IB
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-pii-redactor
+pip install "git+https://github.com/Trysac/u009-pii-redactor"
 # or
-uv add trysac-pii-redactor
+uv add "git+https://github.com/Trysac/u009-pii-redactor"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
