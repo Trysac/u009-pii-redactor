@@ -1,7 +1,7 @@
 [project]
 name = "trysac-pii-redactor"
 dynamic = ["version"]
-description = "Detect and mask emails, phones, Luhn-valid cards, ISO 13616 IBANs and IPv4 addresses before text reaches an LLM, with reversible placeholders and a written threat model"
+description = "Detect and mask emails, phones, Luhn-valid cards, ISO 13616 IBANs, IPv4 addresses and Spanish DNI/NIE numbers before text reaches an LLM, with reversible placeholders and a written threat model"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"

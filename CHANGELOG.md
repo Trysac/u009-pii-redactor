@@ -9,6 +9,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- Built-in `ES_ID` detector for Spanish DNI and NIE numbers, validated with the mod 23 check letter. Other identity documents are still not detected.
 - Added `redact`/`restore` with EMAIL, PHONE, CARD (Luhn), IBAN (ISO 13616) and IPV4 detectors, custom `Detector` support, a reversible `Vault`, typed `RedactorError` codes, input size limits and a written threat model.
 
 

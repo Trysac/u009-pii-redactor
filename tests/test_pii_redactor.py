@@ -82,7 +82,14 @@ def test_null_handler_is_installed() -> None:
 
 
 def test_builtin_detector_names() -> None:
-    assert [d.name for d in BUILTIN_DETECTORS] == ["EMAIL", "PHONE", "CARD", "IBAN", "IPV4"]
+    assert [d.name for d in BUILTIN_DETECTORS] == [
+        "EMAIL",
+        "PHONE",
+        "CARD",
+        "IBAN",
+        "IPV4",
+        "ES_ID",
+    ]
 
 
 def test_acceptance_example() -> None:
