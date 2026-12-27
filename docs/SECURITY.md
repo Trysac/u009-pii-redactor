@@ -18,7 +18,7 @@ afterwards from a local vault. This document is the written threat model of the 
 
 ### What the library does not defend
 
-- **Names, addresses, passports and identity documents other than the Spanish DNI/NIE.** There is no NER. Plug a custom `Detector` for them. DNI/NIE are only matched in uppercase, with no separator other than one hyphen before the letter; a random 8-digit code plus letter passes the check 1 time in 23.
+- **Names, addresses, passports and identity documents other than the Spanish DNI/NIE.** There is no NER. Plug a custom `Detector` for them. DNI/NIE are matched with no separator other than one hyphen before the letter; a random 8-digit code plus letter passes the check 1 time in 23.
 - **Obfuscated values** such as spelled-out digits, `ana [at] example.com` or zero-width characters.
 - **Placeholder injection.** An attacker in the same conversation can type a placeholder to have
   its value restored. Use one vault per trust boundary (per user or per conversation). Input that

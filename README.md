@@ -5,7 +5,7 @@
 
 Detect and mask emails, phones, Luhn-valid cards, ISO 13616 IBANs, IPv4 addresses and Spanish DNI/NIE numbers before text reaches an LLM, with reversible placeholders and a written threat model.
 
-The only identity documents detected are the Spanish DNI and NIE (uppercase, check letter verified). Passports, other countries' documents, names and addresses are not detected: pass your own `Detector` next to `BUILTIN_DETECTORS`.
+The only identity documents detected are the Spanish DNI and NIE (check letter verified). Passports, other countries' documents, names and addresses are not detected: pass your own `Detector` next to `BUILTIN_DETECTORS`.
 
 ## Problem
 

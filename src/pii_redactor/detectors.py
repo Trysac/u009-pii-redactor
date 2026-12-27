@@ -38,7 +38,7 @@ _IBAN = _BEFORE + _IBAN_BODY + r"(?!\w)"
 
 _OCTET = r"(?:25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9])"
 _IPV4 = _BEFORE + "(?:" + _OCTET + r"\.){3}" + _OCTET + r"(?!\w|\.[0-9])"
-_ES_ID = _BEFORE + r"(?:[0-9]{8}|[XYZ][0-9]{7})-?[A-Z](?!\w)"
+_ES_ID = _BEFORE + r"(?:[0-9]{8}|[XYZxyz][0-9]{7})-?[A-Za-z](?!\w)"
 _ES_ID_LETTERS = "TRWAGMYFPDXBNJZSQVHLCKE"
 
 _NOT_PHONE_SHAPES: tuple[re.Pattern[str], ...] = (
@@ -137,7 +137,7 @@ def _valid_iban(text: str) -> bool:
 
 def _valid_es_id(text: str) -> bool:
     """Check the control letter of a Spanish DNI or NIE (number modulo 23)."""
-    compact = text.replace("-", "")
+    compact = text.replace("-", "").upper()
     number = compact[:-1].translate(str.maketrans("XYZ", "012"))
     return _ES_ID_LETTERS[int(number) % 23] == compact[-1]
 

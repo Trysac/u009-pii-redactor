@@ -1,6 +1,6 @@
 """Detect and mask PII before text reaches an LLM, with reversible placeholders.
 
-``redact`` replaces emails, phone numbers, Luhn-valid card numbers, ISO 13616 IBANs and
+``redact`` replaces emails, phone numbers, Luhn-valid card numbers, ISO 13616 IBANs,
 IPv4 addresses and Spanish DNI/NIE numbers with stable placeholders such as ``<EMAIL_1>`` and
 stores the originals in a local :class:`Vault`. ``restore`` puts them back into the model's
 answer.
